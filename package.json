@@ -11,6 +11,9 @@
   "description": "",
   "type": "module",
   "dependencies": {
-    "fastify": "^5.6.2"
+    "@fastify/jwt": "^10.0.0",
+    "@fastify/mongodb": "^9.0.2",
+    "fastify": "^5.6.2",
+    "fastify-plugin": "^5.1.0"
   }
 }
